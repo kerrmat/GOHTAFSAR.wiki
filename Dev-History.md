@@ -13,3 +13,7 @@ Removed Controller.java, added Bullet.java. main.java now tests player and weapo
 AS 1/13/2020 6:20pm
 
 added inline comments for the 3 big object files. added four children to bullet, which is now an abstract class
+
+AS 1/13/2020 7:30pm
+
+created enemy abstract class. created 3 children classes for enemy
