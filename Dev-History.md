@@ -9,3 +9,7 @@ Fixed the package issue. We now have a buildable main. Added a wiki page for dev
 AS 1/13/2020 4:20pm
 
 Removed Controller.java, added Bullet.java. main.java now tests player and weapon objects. Package should be behaving correctly. Currently debating whether or not weapon/bullet classes should have children for various types or if type can be handled as a variable.
+
+AS 1/13/2020 6:20pm
+
+added inline comments for the 3 big object files. added four children to bullet, which is now an abstract class
