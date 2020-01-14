@@ -19,3 +19,7 @@ AS 1/13/2020 7:30pm
 created enemy abstract class. created 3 children classes for enemy
 
 ### Alpha v1 1/13/2020 7:30pm
+
+AS 1/13/2020 7:40pm
+
+considered deleting matt's compile file because according to dom his mom is "mega gay"
