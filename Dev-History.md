@@ -23,3 +23,8 @@ created enemy abstract class. created 3 children classes for enemy
 AS 1/13/2020 7:40pm
 
 considered deleting matt's compile file because according to dom his mom is "mega gay"
+
+MK 1/13/2020
+
+Added Driver.java file, which contains Graphics rendering, and will ultimately contain the game loop
+Added rendering of a rectangle at the player's position
