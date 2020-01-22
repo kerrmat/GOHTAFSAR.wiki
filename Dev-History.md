@@ -32,3 +32,7 @@ Added rendering of a rectangle at the player's position
 AS 1/13/2020
 
 removed time stamps from wiki, not necessary or accurate tbh. added another enemy class. sipping a few beers while contemplating what to f around with next.
+
+AS 1/21/2020
+
+modified several class files to better reflect new design. some objects have width and height to reflect their eventual object size (will work towards all objects). fire rate is now handled by each specific weapon. cooldown timer on each weapon will also be handled by each weapon object. updated a slew of values. completely UNTESTED
